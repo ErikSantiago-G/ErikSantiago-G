@@ -1,15 +1,69 @@
-# 💫 About Me:
-Soy estudiante de Ingeniería Informática con una sólida formación en bases de datos relacionales (SQL) y experiencia en el análisis y gestión de datos. Me caracterizo por aplicar metodologías ágiles como Scrum para el desarrollo colaborativo de proyectos y la mejora continua.<br><br>Tengo gran interés en seguir aprendiendo y fortaleciendo mis habilidades en desarrollo Full Stack, buscando combinar el análisis lógico con la creatividad del diseño y la programación. Me apasiona construir soluciones tecnológicas eficientes, escalables y orientadas a mejorar la experiencia del usuario.
+<h1 align="center">¡Hola! 👋 Bienvenido a mi perfil</h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Data+Scientist+%F0%9F%93%8A;Modelado+de+Machine+Learning+%F0%9F%A4%96;Analista+Predictivo+%F0%9F%94%AE;Desarrollador+Python+%F0%9F%90%8D&center=true&width=500&height=45&color=14354C&vCenter=true&size=22" alt="Typing SVG" />
+</p>
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Sg1861111@gmail.com) 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="450">
+</p>
 
-# 💻 Tech Stack:
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ErikSantiago-G&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ErikSantiago-G&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ErikSantiago-G&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Sobre mí
+
+- 🧠 Modelado de Machine Learning
+- 📈 Análisis Predictivo
+- 🗄️ Bases de Datos
+- 🐍 Desarrollo en Python
+- 🇬🇧 Inglés — Nivel B1
+
+---
+
+## 🛠️ Lenguajes y Tecnologías
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5%20-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS%20-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL%20-%23025E8C.svg?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
+
+---
+
+## 📊 Machine Learning & Data
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+</p>
+
+---
+
+## 🔧 Control de Versiones
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git%20-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+---
+
+## 📫 ¡Contáctame!
+
+<p align="center">
+  <img src="https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/handshake.gif" width="350">
+</p>
+
+<p align="center">
+  <a href="mailto:Sg1861111@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Sg1861111%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="450">
+</p>
