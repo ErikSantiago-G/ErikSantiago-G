@@ -10,7 +10,7 @@
 
 ---
 
-## 🚀 Sobre mí
+##  Sobre mí
 
 - 🧠 Modelado de Machine Learning
 - 📈 Análisis Predictivo
@@ -20,7 +20,7 @@
 
 ---
 
-## 🛠️ Lenguajes y Tecnologías
+##  Lenguajes y Tecnologías
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5%20-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
@@ -32,7 +32,7 @@
 
 ---
 
-## 📊 Machine Learning & Data
+##  Machine Learning & Data
 
 <p align="center">
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
@@ -43,7 +43,7 @@
 
 ---
 
-## 🔧 Control de Versiones
+##  Control de Versiones
 
 <p align="center">
   <img src="https://img.shields.io/badge/Git%20-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
